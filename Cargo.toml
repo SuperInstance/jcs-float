@@ -1,0 +1,20 @@
+[package]
+name = "jcs-float"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+description = "RFC 8785 (JCS) NUMBER serialization for f64: ECMAScript Number::toString semantics, shortest round-trip digits with the exact-midpoint even-tie rule, differentially validated against CPython repr"
+repository = "https://github.com/SuperInstance/jcs-float"
+documentation = "https://docs.rs/jcs-float"
+readme = "README.md"
+exclude = ["scripts/__pycache__/*", "*.pyc", ".gitignore"]
+keywords = ["jcs", "rfc8785", "canonicalization", "json", "float"]
+categories = ["encoding", "no-std", "parser-implementations"]
+
+[features]
+default = ["std"]
+std = []
+
+[profile.release]
+opt-level = 2
